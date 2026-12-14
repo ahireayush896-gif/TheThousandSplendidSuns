@@ -1,3 +1,4 @@
+// Version 2.0
 // Version 3.0 on main
 export enum WeatherAlertLevel {
   LOW = 'LOW',
