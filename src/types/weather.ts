@@ -1,4 +1,5 @@
 // Version 2.0
+// Version 3.0 on main
 export type WeatherCondition = 'sunny' | 'rainy' | 'cloudy' | 'stormy' | 'snowy' | 'windy';
 
 export interface HourlyForecastData {
